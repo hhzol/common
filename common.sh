@@ -292,9 +292,10 @@ fi
 
 # 给固件保留配置更新固件的保留项目
 cat >> "${KEEPD_PATH}" <<-EOF
-/etc/config/AdGuardHome.yaml
-/www/luci-static/argon/background
-/etc/smartdns/custom.conf
+/etc/nasip.sh
+/etc/nas1ip.sh
+/etc/opip.sh
+/etc/shadow
 EOF
 }
 
