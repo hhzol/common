@@ -242,6 +242,7 @@ rm -rf ${HOME_PATH}/feeds/luci/applications/{luci-app-homeproxy,luci-app-unblock
 rm -rf ${HOME_PATH}/feeds/luci/themes/luci-theme-argon
 rm -rf ${HOME_PATH}/package/feeds/packages/{ovsd,jool,sub-web,dae,onionshare-cli,cloudreve,openvswitch}
 rm -rf ${HOME_PATH}/feeds/packages/net/{ovsd,jool,sub-web,dae,onionshare-cli,cloudreve,openvswitch}
+rm -rf ${HOME_PATH}/feeds/passwall_packages/shadowsocks-rust
 
 # 更新golang和node版本
 #gitsvn https://github.com/sbwml/packages_lang_golang ${HOME_PATH}/feeds/packages/lang/golang
